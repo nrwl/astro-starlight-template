@@ -11,10 +11,10 @@
   "dependencies": {},
   "devDependencies": {
     "@astrojs/check": "^0.9.9",
-    "@nx/js": "24.0.0",
-    "@nx/workspace": "24.0.0",
+    "@nx/js": "24.1.0",
+    "@nx/workspace": "24.1.0",
     "@types/node": "^24.0.0",
-    "nx": "24.0.0",
+    "nx": "24.1.0",
     "typescript": "~6.0.3"
   }
 }
